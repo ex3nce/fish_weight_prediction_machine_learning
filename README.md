@@ -29,3 +29,21 @@ If your function does not return a list of predictions or we cannot compute the 
 *   Joblib
 *   Matplotlib
 *   Pipenv
+# Лабораторная №2 — прогноз массы рыбы
+
+Ветка `lab/02-regression` от `master` исходного проекта. Для работы используется
+поставляемый с проектом `fish_participant.csv`.
+
+Из корня проекта в PowerShell:
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements-lab02.txt
+.\.venv\Scripts\python.exe -m src.train
+.\.venv\Scripts\python.exe -m src.evaluate
+.\.venv\Scripts\python.exe -m pytest -q
+```
+
+[Отчёт](reports/lab02-report.md), [блокнот](notebooks/02-regression.ipynb),
+[паспорт модели](models/model-card.md), [экспорт MLflow](reports/lab02-mlflow.json).
+Локальные результаты, модель и журнал MLflow сохраняются в `runs/lab02/`.
