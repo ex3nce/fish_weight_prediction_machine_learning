@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "test_fraction": 0.2,
+  "folds": 5,
+  "group_tolerance_cm": 0.1,
+  "ridge_alphas": [0.01, 0.1, 1, 10, 100],
+  "forest_depths": [4, 8, null],
+  "forest_trees": 150,
+  "bootstrap_repeats": 2000,
+  "source_commit": "c948d7fa6e6e79f511ac1773fa2d2b11c431e8a9"
+}
